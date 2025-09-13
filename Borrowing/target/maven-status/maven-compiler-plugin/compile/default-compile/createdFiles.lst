@@ -1,0 +1,7 @@
+com\Borrowing\Model\User.class
+com\Borrowing\Client\BookClient.class
+com\Borrowing\Borrowing\BorrowingApplication.class
+com\Borrowing\Model\BorrowingInfo.class
+com\Borrowing\Client\UserClient.class
+com\Borrowing\Model\Books.class
+com\Borrowing\Apis\BorrowingController.class
